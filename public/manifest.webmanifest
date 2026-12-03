@@ -1,0 +1,12 @@
+{
+  "name":"Perfect Note — Study Space",
+  "short_name":"Perfect Note",
+  "description":"A focused notebook and handwriting workspace.",
+  "start_url":"/",
+  "scope":"/",
+  "display":"standalone",
+  "background_color":"#0d1220",
+  "theme_color":"#151c2d",
+  "orientation":"any",
+  "icons":[{"src":"/icons/perfect-note.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]
+}
